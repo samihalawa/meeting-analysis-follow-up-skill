@@ -43,6 +43,14 @@ Never invent a missing file. If a context file is absent, analyze from the trans
 - Do not tailor this to one person's career, company, or stack.
 - If there is no new meeting, do not invent one.
 
+## Current Follow-Up And Commercial Stage
+
+Before identifying an outstanding promise or drafting a follow-up, reconcile the complete relevant inbound, Sent, Drafts, attachments and later calendar/provider events. A transcript is evidence of that meeting, not proof that its next step is still outstanding; recover any later reply, delivered artifact, final decision or completed filing. Verify again before an authorized send and read back native Sent afterward. Never resend a correct package because an earlier checkpoint was incomplete.
+
+When comparing this meeting with other opportunities, use `$inbox-forensic-action-operator-skill`. A recruiter screen, attractive salary, first interview or generic interest is an early lead; employment enters the qualified ranking only at final selection, offer or contracting. Other commercial work needs concrete progress beyond the first approach. Separate public tenders/applications and verify their current official platform records. Keep actual stage, next actor, deadline and supporting evidence explicit.
+
+Recover known accepted prices and supplier/acquisition costs before declaring profit unknown. For this owner's rankings, own labour and technical implementation are zero cash cost unless binding requirements force separate staff; optional outsourcing is a scenario. Deduct genuine external costs, distinguish fixed from contingent compensation, revenue from profit and held/available cash, and keep noncash credits separate. Do not invent probabilities or treat a proposed budget as won revenue.
+
 ## Optional Context Sources
 
 This skill reconstructs recent conversational evidence.
