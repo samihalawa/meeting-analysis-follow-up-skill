@@ -37,7 +37,7 @@ Never invent a missing file. If a context file is absent, analyze from the trans
 - Extract real pain points, not generic industry clichés.
 - Keep the debrief useful to any later reader who was not in the room.
 - Match the meeting language in the email. Keep the debrief in the operator's working language unless they ask otherwise.
-- Do not send the email unless the user explicitly asks to send it.
+- When the user asked only for analysis/debrief, stage one draft; when the user's request or standing workflow authorizes sending the follow-up, send directly after preflight and verify in native Sent.
 - Do not attach the internal debrief PDF to the email unless the meeting asked for a written recap or the user requests it.
 - Do not bind the workflow to one recorder, CRM, or job board. Those may be sources; they are not the skill.
 - Do not tailor this to one person's career, company, or stack.
@@ -185,7 +185,7 @@ Fallbacks: `google-chrome`, `msedge`, or `soffice` only if a Chromium-family bro
 
 ### 6. Draft the impression-aware follow-up email
 
-Create one draft. Do not send unless asked.
+Stage one draft when only analysis/debrief was requested, or send directly with native Sent readback when the request authorizes sending.
 
 Purpose: make the counterparts feel accurately heard, and leave a cleaner professional impression than the live conversation alone.
 
